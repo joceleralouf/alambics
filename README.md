@@ -34,5 +34,21 @@ node source/mk.mjs
 
 - 3D : [three.js](https://threejs.org), licence MIT.
 - Polices : Rokkitt et Cabin, Google Fonts.
-- Ruisseau (`sons/eau.mp3`) : gluckose, Freesound, CC0, via [Blanket](https://github.com/rafaelmardojai/blanket).
-- Six autres sons (feu, ébullition, fond, bulles, gouttes, moteur) ne sont pas encore dans le dépôt : leur licence reste à confirmer. Le site marche sans eux, avec les sons de vapeur, de gaz et de chocs fabriqués par `son.js`.
+
+### Sons
+
+Tous les enregistrements de `sons/` sont CC0 ou du domaine public. Ils ont été coupés, filtrés et mis à niveau.
+
+| Fichier | Enregistrement d'origine | Auteur | Licence |
+|---|---|---|---|
+| `feu.mp3` | [Fireplace](https://soundbible.com/1543-Fireplace.html), via [Blanket](https://github.com/rafaelmardojai/blanket) | ezwa | Domaine public |
+| `eau.mp3` | [Stream](https://freesound.org/people/gluckose/sounds/333987/), via Blanket | gluckose | CC0 |
+| `ebullition.mp3`, `fond.mp3` | [Boiling water](https://bigsoundbank.com/detail-0149-boiling-water.html) | Joseph Sardin | CC0 |
+| `bulles.mp3` | [Water bubbles](https://bigsoundbank.com/water-bubbles-s0150.html) | Joseph Sardin | CC0 |
+| `moteur.mp3` | [Washing Machine 2](https://freesound.org/people/timgormly/sounds/151269/), via [ESC-50](https://github.com/karolpiczak/ESC-50) | timgormly | CC0 |
+| `gouttes.mp3` | [Water drop](https://freesound.org/people/Elfman-Rox/sounds/156907/), via ESC-50 | Elfman-Rox | CC0 |
+| `gouttes.mp3` | [Water Drop](https://freesound.org/people/willstepp/sounds/188293/), via ESC-50 | willstepp | CC0 |
+| `gouttes.mp3` | [water dripping 1](https://freesound.org/people/hybu/sounds/139748/), via ESC-50 | hybu | CC0 |
+| `gouttes.mp3` | [Water droplets](https://freesound.org/people/l3ardoc/sounds/212604/), via ESC-50 | l3ardoc | CC0 |
+
+La vapeur, le gaz et les chocs sont fabriqués par `son.js`.
